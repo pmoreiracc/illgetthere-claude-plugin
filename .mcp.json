@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "illgetthere": {
+      "type": "http",
+      "url": "https://illgetthere.com.br/mcp"
+    }
+  }
+}
